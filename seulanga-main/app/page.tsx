@@ -18,7 +18,7 @@ import {
   MapPin,
 } from "lucide-react";
 import Link from "next/link";
-
+import Image from "next/image";
 export default function HomePage() {
   const services = [
     {
@@ -53,7 +53,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
-              <Building2 className="h-8 w-8 text-primary" />
+<Image src="/logoosn.jpeg" alt="Logo OSN"width={48} height={48} className="h-12w-12 object-contain" /> 
               <div>
                 <h1 className="text-xl font-bold text-gray-900">
                   One Seulanga Nusantara
